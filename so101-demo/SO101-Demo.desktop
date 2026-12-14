@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=SO-101 시연
+Name[ko]=SO-101 시연
+Comment=리더·팔로워 원격 조종 시연 시작 및 중지
+Exec=/home/tae/.local/share/so101-demo/launch.sh
+Icon=/home/tae/.local/share/so101-demo/icon.svg
+Terminal=false
+Categories=Education;Robotics;
+StartupNotify=false
+StartupWMClass=so101-demo

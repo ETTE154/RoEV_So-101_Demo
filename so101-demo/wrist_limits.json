@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "role": "follower",
+  "joint": "wrist_flex",
+  "motor_id": 4,
+  "port": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5AE6058414-if00",
+  "robot_id": "my_follower",
+  "calibration_sha256": "6c02d7e772000810a6e81f4f37271d264a73feec079c94d835a956bc006a88f3",
+  "base": {
+    "id": 4,
+    "drive_mode": 0,
+    "homing_offset": -1839,
+    "range_min": 879,
+    "range_max": 2913
+  },
+  "limits": {
+    "min": 879,
+    "max": 3203
+  },
+  "capture": {
+    "position": 3226,
+    "boundary": "max",
+    "margin_counts": 23
+  },
+  "operator_verified": true,
+  "captured_at": "2026-11-20T18:11:08.181618+09:00",
+  "sample_span": 0
+}

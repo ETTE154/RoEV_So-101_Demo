@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+lerobot-env/
+*.log
+*.lock
+*.json.pending
+.env

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "python": "/home/tae/lerobot-env/bin/python",
+  "expected_lerobot_version": "0.4.4",
+  "leader": {
+    "port": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5AE6053766-if00",
+    "id": "my_leader",
+    "calibration": "/home/tae/.cache/huggingface/lerobot/calibration/teleoperators/so_leader/my_leader.json"
+  },
+  "follower": {
+    "port": "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5AE6058414-if00",
+    "id": "my_follower",
+    "calibration": "/home/tae/.cache/huggingface/lerobot/calibration/robots/so_follower/my_follower.json"
+  },
+  "fps": 60,
+  "max_relative_target": null,
+  "initial_pose_tolerance_degrees": 20.0,
+  "initial_gripper_tolerance_percent": 30.0,
+  "watchdog_timeout_s": 3.0
+}
