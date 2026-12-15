@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SO-101 실습 – 강사용</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <link rel="stylesheet" href="../shared/brand.css">
+  <link rel="stylesheet" href="instructor.css">
+  <script src="instructor.js" defer></script>
+</head>
+<body>
+  <header class="title-bar">
+    <div class="frame title-inner">
+      <span class="wordmark">
+        <span class="roev-logo" role="img" aria-label="RoEV"></span>
+        <span class="brand-rule" aria-hidden="true">|</span>
+        <span>SO-101 실습</span>
+      </span>
+      <span class="program-role">강사용</span>
+    </div>
+  </header>
+  <div class="menu-bar">
+    <div class="frame menu-list" role="tablist" aria-label="강사용 메뉴">
+      <button id="monitor-tab" type="button" role="tab" aria-controls="monitor-panel" aria-selected="true">진행 모니터</button>
+      <button id="check-tab" type="button" role="tab" aria-controls="check-panel" aria-selected="false" tabindex="-1">수업 전 점검</button>
+      <button id="report-tab" type="button" role="tab" aria-controls="report-panel" aria-selected="false" tabindex="-1">수업 후 리포트</button>
+    </div>
+  </div>
+  <main class="frame workspace">
+    <section id="monitor-panel" role="tabpanel" aria-labelledby="monitor-tab" tabindex="0">
+      <header class="view-heading">
+        <h1 id="groups-heading">조별 진행 현황 <span class="heading-count">10개 조</span></h1>
+        <div class="view-meta"><span>읽기 전용 · 학생 로봇을 제어하지 않음</span><span>기준 시각 <time>10:24:30</time></span></div>
+      </header>
+      <dl class="status-summary" aria-label="상태별 조 수">
+        <div class="active"><dt>진행 중</dt><dd>3<span>개 조</span></dd></div>
+        <div class="pass"><dt>완료</dt><dd>2<span>개 조</span></dd></div>
+        <div class="fail"><dt>오류</dt><dd>2<span>개 조</span></dd></div>
+        <div class="warn"><dt>정체 <small>5분 이상</small></dt><dd>2<span>개 조</span></dd></div>
+        <div class="pending"><dt>연결 끊김</dt><dd>1<span>개 조</span></dd></div>
+      </dl>
+      <section class="table-panel" aria-labelledby="groups-heading">
+        <div class="table-scroll">
+          <table class="group-table" aria-labelledby="groups-heading">
+            <thead>
+              <tr>
+                <th scope="col">조</th><th scope="col">상태</th><th scope="col">실습 단계 및 진행 상황</th>
+                <th scope="col">단계 경과 시간</th><th scope="col">오류 코드 · 증상</th><th scope="col">마지막 신호</th>
+                <th scope="col">AI 학습 상태</th><th scope="col">자동 실행 결과</th>
+              </tr>
+            </thead>
+            <tbody>
+                  <tr>
+                    <th scope="row">1조</th><td><span class="tag active">진행 중</span></td>
+                    <td><span class="stage-number">5</span>AI 학습</td>
+                    <td>1분 08초</td><td class="empty-value" aria-label="오류 없음">—</td>
+                    <td><time>10:24:30</time></td><td>대기 2번째</td><td class="empty-value" aria-label="자동 실행 전">—</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">2조</th><td><span class="tag fail">오류</span></td>
+                    <td><span class="stage-number">0</span>연결 점검 <span class="stage-detail">모터 6개 중 5개 인식</span></td>
+                    <td>2분 12초</td><td>M03 · 3번 모터 인식 안 됨</td>
+                    <td><time>10:24:29</time></td><td>요청 전</td><td class="empty-value" aria-label="자동 실행 전">—</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">3조</th><td><span class="tag active">진행 중</span></td>
+                    <td><span class="stage-number">4</span>시범 녹화 <span class="stage-detail">10회 중 7번째 녹화 중</span></td>
+                    <td>3분 40초</td><td class="empty-value" aria-label="오류 없음">—</td>
+                    <td><time>10:24:30</time></td><td>요청 전</td><td class="empty-value" aria-label="자동 실행 전">—</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">4조</th><td><span class="tag pass">완료</span></td>
+                    <td><span class="stage-number">6</span>자동 실행 <span class="stage-detail">5회 완료</span></td>
+                    <td>3분 45초</td><td class="empty-value" aria-label="오류 없음">—</td>
+                    <td><time>10:24:28</time></td><td>완료 100%</td><td>성공 4회 · 실패 1회</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">5조</th><td><span class="tag active">진행 중</span></td>
+                    <td><span class="stage-number">5</span>AI 학습</td>
+                    <td>4분 20초</td><td class="empty-value" aria-label="오류 없음">—</td>
+                    <td><time>10:24:30</time></td><td>학습 중 64%</td><td class="empty-value" aria-label="자동 실행 전">—</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">6조</th><td><span class="tag warn">정체</span></td>
+                    <td><span class="stage-number">1</span>자세 맞추기 <span class="stage-detail">관절 6개 중 5개 확인</span></td>
+                    <td class="overdue">6분 15초</td><td class="empty-value" aria-label="오류 없음">—</td>
+                    <td><time>10:24:27</time></td><td>요청 전</td><td class="empty-value" aria-label="자동 실행 전">—</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">7조</th><td><span class="tag warn">정체</span></td>
+                    <td><span class="stage-number">5</span>AI 학습</td>
+                    <td class="overdue">5분 09초</td><td class="empty-value" aria-label="오류 없음">—</td>
+                    <td><time>10:24:30</time></td><td>대기 1번째</td><td class="empty-value" aria-label="자동 실행 전">—</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">8조</th><td><span class="tag pass">완료</span></td>
+                    <td><span class="stage-number">6</span>자동 실행 <span class="stage-detail">4회 완료</span></td>
+                    <td>4분 06초</td><td class="empty-value" aria-label="오류 없음">—</td>
+                    <td><time>10:24:28</time></td><td>완료 100%</td><td>성공 3회 · 실패 1회</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">9조</th><td><span class="tag fail">오류</span></td>
+                    <td><span class="stage-number">3</span>카메라 확인 <span class="stage-detail">2대 중 1대 연결</span></td>
+                    <td>1분 36초</td><td>C02 · 손목 카메라 인식 안 됨</td>
+                    <td><time>10:24:29</time></td><td>요청 전</td><td class="empty-value" aria-label="자동 실행 전">—</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">10조</th><td><span class="tag pending">연결 끊김</span></td>
+                    <td><span class="stage-number">2</span>직접 조종 <span class="stage-detail">마지막 동작 · 블록 집기</span></td>
+                    <td>3분 02초</td><td>N01 · 학생 PC 신호 끊김</td>
+                    <td><time>10:23:36</time></td><td>요청 전</td><td class="empty-value" aria-label="자동 실행 전">—</td>
+                  </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="queue-panel" aria-labelledby="queue-heading">
+        <div class="section-heading">
+          <h2 id="queue-heading">AI 학습 서버 대기열</h2>
+        </div>
+        <ol class="queue-list">
+          <li><div><span class="queue-state">학습 중</span><strong>5조</strong><span class="progress-value">64%</span></div>
+            <progress aria-label="5조 학습 진행률" max="100" value="64">64%</progress></li>
+          <li><div><span class="queue-state">대기 1번째</span><strong>7조</strong><span class="progress-value">0%</span></div>
+            <progress aria-label="7조 학습 진행률" max="100" value="0">0%</progress></li>
+          <li><div><span class="queue-state">대기 2번째</span><strong>1조</strong><span class="progress-value">0%</span></div>
+            <progress aria-label="1조 학습 진행률" max="100" value="0">0%</progress></li>
+        </ol>
+      </section>
+    </section>
+      <section id="check-panel" role="tabpanel" tabindex="0" aria-labelledby="check-tab" hidden>
+        <div class="view-heading">
+          <h1>장비 점검 결과</h1>
+          <div class="check-heading-tools">
+            <span class="classroom-meta">마지막 점검 <time datetime="2026-12-10T09:00">09:00</time></span>
+            <button type="button" class="plain-button" aria-disabled="true">점검 다시 실행</button>
+          </div>
+        </div>
+        <section class="table-panel check-server" aria-labelledby="gpu-check-title">
+          <div class="section-heading"><h2 id="gpu-check-title">AI 학습 서버 GPU</h2><span class="tag pass">통과</span></div>
+          <dl class="gpu-values">
+            <div><dt>모델</dt><dd>NVIDIA GeForce RTX 4070</dd></div>
+            <div><dt>메모리 사용량</dt><dd>4.2 / 12 GB</dd></div>
+            <div><dt>온도</dt><dd>53 °C</dd></div>
+          </dl>
+        </section>
+        <div class="classroom-columns">
+          <section class="table-panel" aria-labelledby="pc-check-title">
+            <div class="section-heading">
+              <h2 id="pc-check-title">학생 PC 연결 상태</h2>
+              <span class="classroom-meta">통과 8대 · 주의 1대 · 실패 1대</span>
+            </div>
+            <div class="table-scroll" role="region" tabindex="0" aria-label="학생 PC별 포트와 카메라 점검 표">
+              <table class="classroom-table check-results" aria-labelledby="pc-check-title">
+                <thead><tr><th scope="col">학생 PC</th><th scope="col">리더 포트</th><th scope="col">팔로워 포트</th><th scope="col">정면 카메라 <code>front</code></th><th scope="col">손목 카메라 <code>wrist</code></th><th scope="col">결과</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">PC 01</th><td>COM3</td><td>COM4</td><td>연결됨</td>
+                    <td>연결됨</td><td><span class="tag pass">통과</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">PC 02</th><td>COM3</td><td>COM4</td><td>연결됨</td>
+                    <td>연결됨</td><td><span class="tag pass">통과</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">PC 03</th><td>COM5</td><td>COM6</td><td>연결됨</td>
+                    <td>연결됨</td><td><span class="tag pass">통과</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">PC 04</th><td>COM3</td><td>COM4</td><td>연결됨</td>
+                    <td>연결됨</td><td><span class="tag pass">통과</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">PC 05</th><td>COM3</td><td>COM4</td><td>연결됨</td>
+                    <td>연결됨</td><td><span class="tag pass">통과</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">PC 06</th><td>COM5</td><td>COM6</td><td>연결됨</td>
+                    <td class="check-warn-text">영상 지연</td><td><span class="tag warn">주의</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">PC 07</th><td>COM3</td><td>COM4</td><td>연결됨</td>
+                    <td>연결됨</td><td><span class="tag pass">통과</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">PC 08</th><td>COM3</td><td>COM4</td><td>연결됨</td>
+                    <td>연결됨</td><td><span class="tag pass">통과</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">PC 09</th><td>COM5</td><td>COM6</td><td>연결됨</td>
+                    <td class="check-fail-text">연결 안 됨</td><td><span class="tag fail">실패</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">PC 10</th><td>COM3</td><td>COM4</td><td>연결됨</td>
+                    <td>연결됨</td><td><span class="tag pass">통과</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <aside class="table-panel" aria-labelledby="pc-action-title">
+            <div class="section-heading"><h2 id="pc-action-title">조치가 필요한 PC</h2></div>
+            <div class="check-action">
+              <h3><span class="check-fail-text">PC 09</span> 손목 카메라 연결 안 됨</h3>
+              <p>카메라의 USB 케이블을 다시 꽂으세요.</p>
+            </div>
+            <div class="check-action">
+              <h3><span class="check-warn-text">PC 06</span> 손목 카메라 영상 지연</h3>
+              <p>카메라를 다른 USB 포트에 연결하세요.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <section id="report-panel" role="tabpanel" tabindex="0" aria-labelledby="report-tab" hidden>
+        <div class="view-heading">
+          <h1><time datetime="2026-12-10">2026년 12월 10일</time> 수업 결과</h1>
+          <fieldset class="report-course-picker">
+            <legend>수업 과정</legend>
+            <label><input type="radio" name="report-course" value="4" checked>4차시</label>
+            <label><input type="radio" name="report-course" value="6">6차시</label>
+          </fieldset>
+        </div>
+        <div class="classroom-columns report-course report-course-4">
+          <section class="table-panel" aria-labelledby="report-course-4-results">
+            <div class="section-heading">
+              <h2 id="report-course-4-results">조별 기록</h2>
+              <span class="classroom-meta">녹화 95회 · 10개 조 중 8개 조 AI 학습 완료</span>
+            </div>
+            <div class="table-scroll" role="region" tabindex="0" aria-label="4차시 조별 실습 결과 표">
+              <table class="classroom-table report-results" aria-labelledby="report-course-4-results">
+                <thead><tr><th scope="col">조</th><th scope="col">녹화 횟수</th><th scope="col">AI 학습 상태</th><th scope="col">자동 실행 성공률</th><th scope="col">오류 건수</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">1조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">75%</span> <span class="classroom-meta">(4회 중 3회 성공)</span></td><td>0건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">2조</th><td>8회</td><td><span class="tag pending">미완료</span></td>
+                    <td><span class="empty-value">미실행</span></td><td>2건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">3조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">80%</span> <span class="classroom-meta">(5회 중 4회 성공)</span></td><td>1건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">4조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">80%</span> <span class="classroom-meta">(5회 중 4회 성공)</span></td><td>0건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">5조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">75%</span> <span class="classroom-meta">(4회 중 3회 성공)</span></td><td>0건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">6조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">50%</span> <span class="classroom-meta">(4회 중 2회 성공)</span></td><td>1건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">7조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">100%</span> <span class="classroom-meta">(4회 중 4회 성공)</span></td><td>0건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">8조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">75%</span> <span class="classroom-meta">(4회 중 3회 성공)</span></td><td>0건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">9조</th><td>7회</td><td><span class="tag pending">미완료</span></td>
+                    <td><span class="empty-value">미실행</span></td><td>2건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">10조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">80%</span> <span class="classroom-meta">(5회 중 4회 성공)</span></td><td>0건</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <aside class="classroom-side">
+            <section class="table-panel" aria-labelledby="report-4-errors">
+              <div class="section-heading"><h2 id="report-4-errors">주요 오류</h2></div>
+              <table class="classroom-table report-errors" aria-labelledby="report-4-errors">
+                <thead><tr><th scope="col">유형</th><th scope="col">건수</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">모터 인식 안 됨</th><td>3건</td></tr>
+                  <tr><th scope="row">카메라 연결 끊김</th><td>2건</td></tr>
+                  <tr><th scope="row">관절 움직임 범위 부족</th><td>1건</td></tr>
+                </tbody>
+              </table>
+            </section>
+            <section class="table-panel" aria-labelledby="report-4-retention">
+              <div class="section-heading"><h2 id="report-4-retention">자료 보관</h2></div>
+              <dl class="retention-values">
+                <div><dt>대상</dt><dd>녹화 영상, 조별 결과</dd></div>
+                <div><dt>위치</dt><dd>수업용 PC</dd></div>
+                <div><dt>기간</dt><dd>수업 후 30일</dd></div>
+                <div><dt>삭제 예정일</dt><dd><time datetime="2027-01-09">2027. 01. 09.</time></dd></div>
+              </dl>
+            </section>
+          </aside>
+        </div>
+        <div class="classroom-columns report-course report-course-6">
+          <section class="table-panel" aria-labelledby="report-course-6-results">
+            <div class="section-heading">
+              <h2 id="report-course-6-results">조별 기록</h2>
+              <span class="classroom-meta">녹화 99회 · 10개 조 중 9개 조 AI 학습 완료</span>
+            </div>
+            <div class="table-scroll" role="region" tabindex="0" aria-label="6차시 조별 실습 결과 표">
+              <table class="classroom-table report-results" aria-labelledby="report-course-6-results">
+                <thead><tr><th scope="col">조</th><th scope="col">녹화 횟수</th><th scope="col">AI 학습 상태</th><th scope="col">자동 실행 성공률</th><th scope="col">오류 건수</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">1조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">80%</span> <span class="classroom-meta">(5회 중 4회 성공)</span></td><td>0건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">2조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">60%</span> <span class="classroom-meta">(5회 중 3회 성공)</span></td><td>1건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">3조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">100%</span> <span class="classroom-meta">(5회 중 5회 성공)</span></td><td>0건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">4조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">80%</span> <span class="classroom-meta">(5회 중 4회 성공)</span></td><td>0건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">5조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">80%</span> <span class="classroom-meta">(5회 중 4회 성공)</span></td><td>0건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">6조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">80%</span> <span class="classroom-meta">(5회 중 4회 성공)</span></td><td>1건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">7조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">100%</span> <span class="classroom-meta">(5회 중 5회 성공)</span></td><td>0건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">8조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">75%</span> <span class="classroom-meta">(4회 중 3회 성공)</span></td><td>0건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">9조</th><td>9회</td><td><span class="tag pending">미완료</span></td>
+                    <td><span class="empty-value">미실행</span></td><td>2건</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">10조</th><td>10회</td><td><span class="tag pass">완료</span></td>
+                    <td><span class="success-rate">80%</span> <span class="classroom-meta">(5회 중 4회 성공)</span></td><td>0건</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <aside class="classroom-side">
+            <section class="table-panel" aria-labelledby="report-6-errors">
+              <div class="section-heading"><h2 id="report-6-errors">주요 오류</h2></div>
+              <table class="classroom-table report-errors" aria-labelledby="report-6-errors">
+                <thead><tr><th scope="col">유형</th><th scope="col">건수</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">카메라 연결 끊김</th><td>2건</td></tr>
+                  <tr><th scope="row">모터 인식 안 됨</th><td>1건</td></tr>
+                  <tr><th scope="row">관절 움직임 범위 부족</th><td>1건</td></tr>
+                </tbody>
+              </table>
+            </section>
+            <section class="table-panel" aria-labelledby="report-6-retention">
+              <div class="section-heading"><h2 id="report-6-retention">자료 보관</h2></div>
+              <dl class="retention-values">
+                <div><dt>대상</dt><dd>녹화 영상, 조별 결과</dd></div>
+                <div><dt>위치</dt><dd>수업용 PC</dd></div>
+                <div><dt>기간</dt><dd>수업 후 30일</dd></div>
+                <div><dt>삭제 예정일</dt><dd><time datetime="2027-01-09">2027. 01. 09.</time></dd></div>
+              </dl>
+            </section>
+          </aside>
+        </div>
+      </section>
+  </main>
+</body>
+</html>

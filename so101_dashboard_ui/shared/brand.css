@@ -1,0 +1,9 @@
+/* 원본 시안 하단의 흰색 RoEV 로고만 표시하고 검은 바탕은 상단 바 색에 합성한다. */
+.roev-logo {
+  display: inline-block;
+  flex: none;
+  width: 72px;
+  height: 28px;
+  background: url("roev-logo.png") no-repeat -28px -107px / 128px auto;
+  mix-blend-mode: screen;
+}

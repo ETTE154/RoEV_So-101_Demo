@@ -4,6 +4,27 @@ Jetson Orin Nano에서 SO-101 리더와 팔로워를 원격 조종하는 전시�
 
 [한국어 사용 안내](so101-demo/README.ko.txt) · [실행 설정](so101-demo/config.json) · [손목 한계 설정](so101-demo/wrist_limits.json)
 
+## 교육용 대시보드 인터페이스 가안
+
+중학생의 SO-101 로봇 팔 실습을 위한 **학생용·강사용 인터페이스 가안**을 [so101_dashboard_ui](so101_dashboard_ui/) 폴더에 업로드했습니다.
+
+| 학생용 · 시범 녹화 | 강사용 · 진행 모니터 |
+| --- | --- |
+| ![블록을 상자에 넣는 시범을 녹화하는 학생용 화면](so101_dashboard_ui/screenshots/중학생용/학생_4_시범녹화.png) | ![10개 조의 진행 상황과 AI 학습 대기열을 보여 주는 강사용 화면](so101_dashboard_ui/screenshots/중학생용/강사_1_진행모니터.png) |
+
+[전체 화면 캡처 11장 보기](so101_dashboard_ui/screenshots/중학생용/) · [저장소 ZIP 다운로드](https://github.com/ETTE154/RoEV_So-101_Demo/archive/refs/heads/main.zip)
+
+### 화면 열기
+
+ZIP 파일의 압축을 풀고 `so101_dashboard_ui` 폴더에서 아래 파일을 웹 브라우저로 여세요. 별도 설치 없이 열 수 있습니다. 글꼴과 로고가 표시되도록 `shared` 폴더를 그대로 두세요.
+
+- **학생용** `student/index.html` — 4단계 시범 녹화 화면이 먼저 열립니다. **처음부터 보기**를 누르면 0단계 연결 점검부터 6단계 자동 실행까지 왼쪽 목록에서 살펴볼 수 있습니다.
+- **강사용** `instructor/index.html` — 상단 탭에서 진행 모니터, 수업 전 점검, 수업 후 리포트를 확인할 수 있습니다.
+
+이 가안은 화면 구성과 실습 순서를 검토하기 위한 목업입니다. 화면에 표시된 값은 예시이며, 로봇 제어·카메라 촬영·녹화·AI 학습 기능은 작동하지 않습니다.
+
+글꼴은 [Pretendard](https://github.com/orioncactus/pretendard)를 사용했습니다. [글꼴 라이선스](so101_dashboard_ui/shared/Pretendard-LICENSE.txt)를 함께 제공합니다.
+
 ## 백업 범위
 
 | 저장소 | 젯슨의 원래 위치 | 내용 |

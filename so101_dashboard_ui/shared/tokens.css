@@ -1,0 +1,75 @@
+@font-face {
+  font-family: "Pretendard";
+  src: url("fonts/Pretendard-Regular.otf") format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("fonts/Pretendard-Medium.otf") format("opentype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("fonts/Pretendard-SemiBold.otf") format("opentype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("fonts/Pretendard-Bold.otf") format("opentype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --primary: #0055A2;
+  --primary-dark: #00427E;
+  --secondary: #2A7FC2;
+  --selected: #E8F1FA;
+  --text: #1A1F26;
+  --text-secondary: #4B5563;
+  --muted: #6B7280;
+  --line: #D5DBE3;
+  --line-light: #E7EBF0;
+  --bg: #F4F6F8;
+  --panel: #FFFFFF;
+  --success: #1F7A3A;
+  --success-bg: #E7F4EA;
+  --error: #C4261D;
+  --error-bg: #FBEAE9;
+  --warn-text: #8A5A00;
+  --warn: #E0A100;
+  --warn-bg: #FFF4D9;
+  --offline: #6B7280;
+  --offline-bg: #EEF0F3;
+  --camera-bg: #2B3138;
+
+  --font-sans: "Pretendard", "Malgun Gothic", sans-serif;
+  --font-mono: Consolas, monospace;
+  --fs-12: 12px;
+  --fs-13: 13px;
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+  --fs-20: 20px;
+  --fs-24: 24px;
+  --fs-32: 32px;
+  --fs-40: 40px;
+
+  --sp-4: 4px;
+  --sp-8: 8px;
+  --sp-12: 12px;
+  --sp-16: 16px;
+  --sp-20: 20px;
+  --sp-24: 24px;
+  --sp-32: 32px;
+}
